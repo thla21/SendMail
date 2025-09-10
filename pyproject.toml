@@ -1,0 +1,7 @@
+[project]
+name = "sendmail"
+version = "0.1.0"
+description = "Script Python simples para envio de emails via SMTP com suporte para Gmail e outros provedores de email"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
